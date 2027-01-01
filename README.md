@@ -43,9 +43,6 @@ Personal site for [Amar Ibrahim Fawzy](https://github.com/Amaribrahim-1), a full
 | **Dukkan** — clothes store and staff dashboard; own REST API, AI-directed React frontend | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/dukkan) · [Demo](https://ecommerce-web-rho-nine.vercel.app) · [API](https://github.com/Amaribrahim-1/ecommerce-api) · [Web](https://github.com/Amaribrahim-1/ecommerce-web) |
 | **Exam.io** — full-stack exam platform with real-time anti-cheat, built solo | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/exam-io) · [Demo](https://exam-platform-7r4y.vercel.app) · [Repo](https://github.com/Amaribrahim-1/exam_platform) |
 | **Areej** — Arabic/RTL e-commerce store for a paying client | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/areej) · [Demo](https://areej-store-kappa.vercel.app/) · [Repo](https://github.com/Amaribrahim-1/areej-store) |
-| **Online Bookstore** — storefront with role-based access, search, and cart | Live | [Demo](https://book-store-bay-phi.vercel.app) · [Repo](https://github.com/Amaribrahim-1/Book-Store) |
-
-Bookstore is homepage-only (no case-study route).
 
 ## Stack
 
