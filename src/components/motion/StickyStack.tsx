@@ -8,7 +8,7 @@ import {
 } from "react";
 import { useGSAP } from "@gsap/react";
 
-import { gsap, MOTION_MQ } from "@/lib/gsap";
+import { gsap, MOTION_MQ, ScrollTrigger } from "@/lib/gsap";
 import { cn } from "@/lib/utils";
 
 type StickyStackProps = {
@@ -17,6 +17,8 @@ type StickyStackProps = {
 };
 
 const SCALE_END = 0.85;
+const STICKY_TOP = "6rem";
+const BOTTOM_GAP_PX = 16;
 
 function stickyTopPx(element: HTMLElement): number {
   const parsed = Number.parseFloat(getComputedStyle(element).top);
@@ -56,6 +58,22 @@ function scrubPreviousCards(root: HTMLElement): void {
 }
 
 /**
+ * A card taller than the room under the navbar would stick before its bottom
+ * was ever on screen. Lower its sticky `top` (negative if needed) so it scrolls
+ * until the bottom shows, then sticks.
+ */
+function fitStickyTops(items: readonly HTMLElement[]): void {
+  const viewport = document.documentElement.clientHeight;
+
+  items.forEach((item) => {
+    item.style.setProperty(
+      "--stack-top",
+      `min(${STICKY_TOP}, ${viewport - item.offsetHeight - BOTTOM_GAP_PX}px)`,
+    );
+  });
+}
+
+/**
  * Stacks children as sticky cards. As the next card covers the previous one,
  * the previous scales 1 → 0.85 (transform only). Reduced-motion skips both
  * sticky positioning and the scale scrub so every card stays readable at
@@ -74,7 +92,25 @@ export function StickyStack({ children, className }: StickyStackProps) {
 
       const media = gsap.matchMedia();
       media.add(MOTION_MQ.allow, () => {
+        const stackItems = gsap.utils.toArray<HTMLElement>(
+          root.querySelectorAll("[data-sticky-stack-item]"),
+        );
+        const fit = () => fitStickyTops(stackItems);
+
+        fit();
         scrubPreviousCards(root);
+
+        // Card height changes with fonts and width; the room with the window.
+        const observer = new ResizeObserver(fit);
+        stackItems.forEach((item) => observer.observe(item));
+        window.addEventListener("resize", fit);
+        ScrollTrigger.addEventListener("refreshInit", fit);
+
+        return () => {
+          observer.disconnect();
+          window.removeEventListener("resize", fit);
+          ScrollTrigger.removeEventListener("refreshInit", fit);
+        };
       });
     },
     { dependencies: [items.length], revertOnUpdate: true },
@@ -87,7 +123,7 @@ export function StickyStack({ children, className }: StickyStackProps) {
           key={isValidElement(child) && child.key != null ? child.key : index}
           data-sticky-stack-item
           style={{ zIndex: index + 1 }}
-          className="sticky top-24 motion-reduce:relative motion-reduce:top-auto"
+          className="sticky top-[var(--stack-top,6rem)] motion-reduce:relative motion-reduce:top-auto"
         >
           <div data-sticky-stack-card className="origin-top">
             {child}
