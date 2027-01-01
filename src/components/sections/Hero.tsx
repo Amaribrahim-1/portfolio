@@ -35,7 +35,7 @@ function screenshotFor(slug: string): ProjectScreenshot {
   return screenshot;
 }
 
-const areejScreenshot = screenshotFor("areej");
+const dukkanScreenshot = screenshotFor("dukkan");
 
 function HeroScreenshot({
   screenshot,
@@ -143,7 +143,7 @@ function HeroCollage() {
         >
           <div className="rotate-8">
             <HeroScreenshot
-              screenshot={areejScreenshot}
+              screenshot={dukkanScreenshot}
               sizes="(max-width: 40rem) 14rem, (max-width: 48rem) 16rem, 20rem"
               className={HERO_GLOW_FRAME}
             />

@@ -19,6 +19,18 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
+    title: "Backend",
+    skills: [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "REST APIs",
+      "Supabase",
+    ],
+  },
+  {
     title: "State, Forms & Data",
     skills: [
       "Zustand",
@@ -29,10 +41,8 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    title: "Tools & Backend",
+    title: "Tools",
     skills: [
-      "Supabase",
-      "REST APIs",
       "Git/GitHub",
       "Vite",
       "Postman",

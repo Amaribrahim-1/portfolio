@@ -74,7 +74,7 @@ export function TechStack() {
 
         <IconStrip icons={skillBrandIcons} className="mt-10" />
 
-        <StaggerIn className="mt-10 grid gap-4 sm:grid-cols-2 lg:gap-6">
+        <StaggerIn className="mt-10 grid gap-4 sm:grid-cols-2 sm:[&>*:last-child:nth-child(odd)]:col-span-2 lg:gap-6">
           {skillGroups.map((group, index) => (
             <SkillGroupCard
               key={group.title}

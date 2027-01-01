@@ -12,9 +12,9 @@
 
 # Amar Ibrahim — Portfolio
 
-Personal site for [Amar Ibrahim Fawzy](https://github.com/Amaribrahim-1), a frontend developer based in Egypt. One scrolling homepage plus case-study pages for Exam.io, Areej, and Dukkan.
+Personal site for [Amar Ibrahim Fawzy](https://github.com/Amaribrahim-1), a full-stack developer based in Egypt. One scrolling homepage plus case-study pages for Dukkan, Exam.io, and Areej.
 
-> Frontend Developer building real, production-ready products — not tutorials.
+> Full-Stack Developer building real, production-ready products — not tutorials.
 
 <p align="center">
   <a href="https://portfolio-amaribrahim-1s-projects.vercel.app">
@@ -40,9 +40,9 @@ Personal site for [Amar Ibrahim Fawzy](https://github.com/Amaribrahim-1), a fron
 
 | Project | Status | Links |
 | --- | --- | --- |
+| **Dukkan** — clothes store and staff dashboard; own REST API, AI-directed React frontend | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/dukkan) · [Demo](https://ecommerce-web-rho-nine.vercel.app) · [API](https://github.com/Amaribrahim-1/ecommerce-api) · [Web](https://github.com/Amaribrahim-1/ecommerce-web) |
 | **Exam.io** — full-stack exam platform with real-time anti-cheat, built solo | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/exam-io) · [Demo](https://exam-platform-7r4y.vercel.app) · [Repo](https://github.com/Amaribrahim-1/exam_platform) |
 | **Areej** — Arabic/RTL e-commerce store for a paying client | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/areej) · [Demo](https://areej-store-kappa.vercel.app/) · [Repo](https://github.com/Amaribrahim-1/areej-store) |
-| **Dukkan** — clothes store and staff dashboard; own REST API, frontend built with AI | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/dukkan) · [Demo](https://ecommerce-web-rho-nine.vercel.app) · [API](https://github.com/Amaribrahim-1/ecommerce-api) · [Web](https://github.com/Amaribrahim-1/ecommerce-web) |
 | **Online Bookstore** — storefront with role-based access, search, and cart | Live | [Demo](https://book-store-bay-phi.vercel.app) · [Repo](https://github.com/Amaribrahim-1/Book-Store) |
 
 Bookstore is homepage-only (no case-study route).
@@ -50,7 +50,7 @@ Bookstore is homepage-only (no case-study route).
 ## Stack
 
 <p align="center">
-  <img src="docs/screenshots/tech-stack.jpg" alt="Tech Stack section: icon strip plus grouped skill cards (Core, Frontend & UI, State/Forms & Data, Tools & Backend)" width="920" />
+  <img src="docs/screenshots/tech-stack.jpg" alt="Tech Stack section: icon strip plus grouped skill cards (Core, Frontend & UI, State/Forms & Data, Tools & Backend; older capture)" width="920" />
 </p>
 
 - [Next.js](https://nextjs.org) 16 (App Router) and React 19

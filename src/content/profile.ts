@@ -31,11 +31,11 @@ export type Profile = {
 };
 
 const aboutRows = [
-  "I'm Amar, a frontend developer and final-year Computer Science student (GPA 3.45/4.0) based in Egypt.",
-  "I specialize in React and Next.js, and I care as much about how a product is built as how it looks — clear architecture, real security, and code that holds up in production, not just a nice UI.",
-  "My strongest project so far is Exam.io, a full-stack exam platform with a custom anti-cheat engine and multi-role dashboards.",
+  "I'm Amar, a full-stack developer and final-year Computer Science student (GPA 3.45/4.0) based in Egypt.",
+  "I build interfaces with React and Next.js and APIs with Node.js, Express, and MongoDB, and I care as much about how a product is built as how it looks — clear architecture, real security, and code that holds up in production.",
+  "My strongest project so far is Dukkan, a clothes store with a staff dashboard: I built its REST API, then directed an AI agent to deliver the React frontend on top of it.",
   "I shipped Areej, a real e-commerce store for a paying client, from database security to the storefront UI.",
-  "I'm currently taking on freelance frontend work.",
+  "I'm currently taking on freelance full-stack work.",
 ] as const;
 
 export const contactIntent = aboutRows[4];
@@ -57,9 +57,9 @@ export const contactActions = {
 
 export const profile: Profile = {
   name: "Amar Ibrahim Fawzy",
-  role: "Frontend Developer",
+  role: "Full-Stack Developer",
   tagline:
-    "Frontend Developer building real, production-ready products — not tutorials.",
+    "Full-Stack Developer building real, production-ready products — not tutorials.",
   about: aboutRows.join(" "),
   aboutRows,
   email: "amaribrahimforwork1@gmail.com",
