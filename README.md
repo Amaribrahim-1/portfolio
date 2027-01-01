@@ -12,7 +12,7 @@
 
 # Amar Ibrahim — Portfolio
 
-Personal site for [Amar Ibrahim Fawzy](https://github.com/Amaribrahim-1), a frontend developer based in Egypt. One scrolling homepage plus case-study pages for Exam.io and Areej.
+Personal site for [Amar Ibrahim Fawzy](https://github.com/Amaribrahim-1), a frontend developer based in Egypt. One scrolling homepage plus case-study pages for Exam.io, Areej, and Dukkan.
 
 > Frontend Developer building real, production-ready products — not tutorials.
 
@@ -42,6 +42,7 @@ Personal site for [Amar Ibrahim Fawzy](https://github.com/Amaribrahim-1), a fron
 | --- | --- | --- |
 | **Exam.io** — full-stack exam platform with real-time anti-cheat, built solo | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/exam-io) · [Demo](https://exam-platform-7r4y.vercel.app) · [Repo](https://github.com/Amaribrahim-1/exam_platform) |
 | **Areej** — Arabic/RTL e-commerce store for a paying client | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/areej) · [Demo](https://areej-store-kappa.vercel.app/) · [Repo](https://github.com/Amaribrahim-1/areej-store) |
+| **Dukkan** — clothes store and staff dashboard; own REST API, frontend built with AI | Live | [Case study](https://portfolio-amaribrahim-1s-projects.vercel.app/projects/dukkan) · [Demo](https://ecommerce-web-rho-nine.vercel.app) · [API](https://github.com/Amaribrahim-1/ecommerce-api) · [Web](https://github.com/Amaribrahim-1/ecommerce-web) |
 | **Online Bookstore** — storefront with role-based access, search, and cart | Live | [Demo](https://book-store-bay-phi.vercel.app) · [Repo](https://github.com/Amaribrahim-1/Book-Store) |
 
 Bookstore is homepage-only (no case-study route).
@@ -88,7 +89,7 @@ public/
   images/              portrait and project screenshots
 ```
 
-The `/projects` archive lists every project from `src/content/projects.ts`. Case-study slugs come from `hasCaseStudy: true`. Today that is `/projects/exam-io` and `/projects/areej`.
+The `/projects` archive lists every project from `src/content/projects.ts`. Case-study slugs come from `hasCaseStudy: true`. Today that is `/projects/exam-io`, `/projects/areej`, and `/projects/dukkan`.
 
 To change copy, projects, or contact links, edit `src/content/*.ts` and redeploy.
 

@@ -2,6 +2,8 @@ import type { StaticImageData } from "next/image";
 
 import areejHome from "../../public/images/projects/areej/home.webp";
 import bookstoreHome from "../../public/images/projects/bookstore/home.webp";
+import dukkanDashboard from "../../public/images/projects/dukkan/dashboard.webp";
+import dukkanHome from "../../public/images/projects/dukkan/home.webp";
 import examIoLanding from "../../public/images/projects/exam-io/landing.webp";
 import examIoPreview from "../../public/images/projects/exam-io/preview.webp";
 
@@ -98,6 +100,44 @@ export const projects: Project[] = [
       {
         src: areejHome,
         alt: "Areej Arabic storefront hero: perfume bottle on the left, تسوقي المنتجات on the right.",
+      },
+    ],
+  },
+  {
+    slug: "dukkan",
+    name: "Dukkan",
+    tagline:
+      "Online clothes store with a staff dashboard. I built the REST API; the React frontend was built with AI.",
+    status: "live",
+    statusLabel: "Live",
+    hasCaseStudy: true,
+    bullets: [
+      "REST API with 67 endpoints for a single-merchant store: catalog, cart, cash-on-delivery orders, returns, coupons, and reports, documented with OpenAPI.",
+      "Two customers cannot buy the same last unit, an order keeps the prices from the moment it was placed, and every amount is calculated on the server.",
+      "Three staff roles (catalog manager, order operator, admin), each limited to its own sections, with an audit log for sensitive changes.",
+      "The React storefront and dashboard were built with AI as a real client for the API.",
+    ],
+    tech: [
+      "Node.js",
+      "Express 5",
+      "MongoDB",
+      "Mongoose",
+      "Zod",
+      "JWT",
+      "React",
+      "TanStack Query",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://ecommerce-web-rho-nine.vercel.app",
+    repoUrl: "https://github.com/Amaribrahim-1/ecommerce-api",
+    screenshots: [
+      {
+        src: dukkanHome,
+        alt: "Dukkan store home page with category navigation, headline, and featured clothing.",
+      },
+      {
+        src: dukkanDashboard,
+        alt: "Dukkan staff dashboard overview with pending orders, returns, and low-stock counts.",
       },
     ],
   },
