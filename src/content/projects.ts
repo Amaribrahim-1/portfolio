@@ -1,7 +1,6 @@
 import type { StaticImageData } from "next/image";
 
 import areejHome from "../../public/images/projects/areej/home.webp";
-import bookstoreHome from "../../public/images/projects/bookstore/home.webp";
 import dukkanDashboard from "../../public/images/projects/dukkan/dashboard.webp";
 import dukkanHome from "../../public/images/projects/dukkan/home.webp";
 import examIoLanding from "../../public/images/projects/exam-io/landing.webp";
@@ -138,38 +137,6 @@ export const projects: Project[] = [
       {
         src: areejHome,
         alt: "Areej Arabic storefront hero: perfume bottle on the left, تسوقي المنتجات on the right.",
-      },
-    ],
-  },
-  {
-    slug: "online-bookstore",
-    name: "Online Bookstore",
-    tagline:
-      "E-commerce storefront with role-based access, search, category filtering, and pagination.",
-    status: "live",
-    statusLabel: "Live",
-    hasCaseStudy: false,
-    bullets: [
-      "Full e-commerce storefront with role-based access (User & Admin), search, category filtering, and pagination.",
-      "Cart and wishlist system with quantity management and stock enforcement, persisted across sessions via localStorage using custom hooks.",
-      "Rendering performance with React.memo, useMemo, and useCallback, plus route-level lazy loading.",
-      "REST API endpoints via Axios with async state handling, loading skeletons, and error boundaries.",
-    ],
-    tech: [
-      "React",
-      "Vite",
-      "React Router",
-      "Context API",
-      "Axios",
-      "React Hook Form",
-      "CSS",
-    ],
-    liveUrl: "https://book-store-bay-phi.vercel.app",
-    repoUrl: "https://github.com/Amaribrahim-1/Book-Store",
-    screenshots: [
-      {
-        src: bookstoreHome,
-        alt: "Online Bookstore home page with featured books and storefront navigation.",
       },
     ],
   },
