@@ -37,6 +37,44 @@ export const examIoCollageScreenshot: ProjectScreenshot = {
 
 export const projects: Project[] = [
   {
+    slug: "dukkan",
+    name: "Dukkan",
+    tagline:
+      "Clothes store with a staff dashboard: a REST API I built, and a React frontend I delivered by directing an AI agent.",
+    status: "live",
+    statusLabel: "Live",
+    hasCaseStudy: true,
+    bullets: [
+      "REST API with 67 endpoints for a single-merchant store: catalog, cart, cash-on-delivery orders, returns, coupons, and reports, documented with OpenAPI.",
+      "Two customers cannot buy the same last unit, an order keeps the prices from the moment it was placed, and every amount is calculated on the server.",
+      "Three staff roles (catalog manager, order operator, admin), each limited to its own sections, with an audit log for sensitive changes.",
+      "AI-directed frontend: I delegated the React storefront and dashboard to an AI agent and steered it with written rules, a five-task plan with done criteria, a read-only boundary around my backend, and lint, unit, and end-to-end checks.",
+    ],
+    tech: [
+      "Node.js",
+      "Express 5",
+      "MongoDB",
+      "React",
+      "Mongoose",
+      "Zod",
+      "JWT",
+      "TanStack Query",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://ecommerce-web-rho-nine.vercel.app",
+    repoUrl: "https://github.com/Amaribrahim-1/ecommerce-api",
+    screenshots: [
+      {
+        src: dukkanHome,
+        alt: "Dukkan store home page with category navigation, headline, and featured clothing.",
+      },
+      {
+        src: dukkanDashboard,
+        alt: "Dukkan staff dashboard overview with pending orders, returns, and low-stock counts.",
+      },
+    ],
+  },
+  {
     slug: "exam-io",
     name: "Exam.io",
     tagline: "Full-stack exam platform with real-time anti-cheat, built solo.",
@@ -100,44 +138,6 @@ export const projects: Project[] = [
       {
         src: areejHome,
         alt: "Areej Arabic storefront hero: perfume bottle on the left, تسوقي المنتجات on the right.",
-      },
-    ],
-  },
-  {
-    slug: "dukkan",
-    name: "Dukkan",
-    tagline:
-      "Online clothes store with a staff dashboard. I built the REST API; the React frontend was built with AI.",
-    status: "live",
-    statusLabel: "Live",
-    hasCaseStudy: true,
-    bullets: [
-      "REST API with 67 endpoints for a single-merchant store: catalog, cart, cash-on-delivery orders, returns, coupons, and reports, documented with OpenAPI.",
-      "Two customers cannot buy the same last unit, an order keeps the prices from the moment it was placed, and every amount is calculated on the server.",
-      "Three staff roles (catalog manager, order operator, admin), each limited to its own sections, with an audit log for sensitive changes.",
-      "The React storefront and dashboard were built with AI as a real client for the API.",
-    ],
-    tech: [
-      "Node.js",
-      "Express 5",
-      "MongoDB",
-      "Mongoose",
-      "Zod",
-      "JWT",
-      "React",
-      "TanStack Query",
-      "Tailwind CSS",
-    ],
-    liveUrl: "https://ecommerce-web-rho-nine.vercel.app",
-    repoUrl: "https://github.com/Amaribrahim-1/ecommerce-api",
-    screenshots: [
-      {
-        src: dukkanHome,
-        alt: "Dukkan store home page with category navigation, headline, and featured clothing.",
-      },
-      {
-        src: dukkanDashboard,
-        alt: "Dukkan staff dashboard overview with pending orders, returns, and low-stock counts.",
       },
     ],
   },
